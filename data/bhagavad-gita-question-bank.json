@@ -1,0 +1,1806 @@
+{
+  "description": "Private source backup for the Bhagavad Gita question import completed in Firestore on 2026-10-02.",
+  "questionCount": 150,
+  "questions": [
+    {
+      "sourceId": "0",
+      "text": "What does Krishna advise Arjuna to do in the face of challenges and dilemmas?",
+      "options": [
+        "Renounce the world",
+        "Fight with determination and without attachment",
+        "Seek revenge",
+        "Surrender to the enemy"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "1",
+      "text": "Which class of men is explained in Bhagavad Gita for the self realization?",
+      "options": [
+        "Empirical/ philosophical speculation",
+        "Devotional service",
+        "None of the above",
+        "Both A and B"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "2",
+      "text": "Religion without philosophy is _____",
+      "options": [
+        "Sentiment",
+        "Fanaticism",
+        "Superstition",
+        "Both A and B"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "3",
+      "text": "What does the sannyasi means according to Bhagavad Gita",
+      "options": [
+        "One who retire from fruitive activities",
+        "One who adopt devotional service without discharging his prescribed duties",
+        "One who leaves everything and goes to Himalaya",
+        "Both A and B"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "4",
+      "text": "Why the whole institutions of varna & ashram is designed?",
+      "options": [
+        "To live life happily",
+        "To blaspheme the other religions",
+        "To have sensual pleasure",
+        "To reach this goal of life"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "5",
+      "text": "Why the whole institutions of varna & ashram is designed?",
+      "options": [
+        "To live life happily",
+        "To blaspheme the other religions",
+        "To have sensual pleasure",
+        "To reach this goal of life"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "6",
+      "text": "Which is the ultimate path of yoga leading to the realization of God?",
+      "options": [
+        "Gyan Yoga",
+        "Ashtanga Yoga",
+        "Karma Yoga",
+        "Bhakti Yoga"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "7",
+      "text": "What is the meaning of the term \" Yajña \"?",
+      "options": [
+        "Ritual sacrifice or offering",
+        "Meditation technique",
+        "Vishnu",
+        "a & c both"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "8",
+      "text": "According to Vedic scriptures which Yajña is recommended in the age of Kali?",
+      "options": [
+        "Sankirtan Yajña",
+        "Gyana Yajña",
+        "Prana Yajña",
+        "Ashwamedha Yajña"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "9",
+      "text": "Which shloka resembles the correct meaning of “Kṛṣṇa Himself is the beneficiary of all kinds of yajñas”?",
+      "options": [
+        "bhoktāraṁ yajña-tapasām",
+        "parasparaṁ bhāvayantaḥ",
+        "śreyaḥ param avāpsyatha",
+        "te devā bhāvayantu vaḥ"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "10",
+      "text": "Who can perform Sankirtan-Yajña?",
+      "options": [
+        "only saints",
+        "anyone",
+        "Servent of Lord",
+        "no-one"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "11",
+      "text": "According to the Vedānta There are five causes for the accomplishment of all action. which one of the following action?",
+      "options": [
+        "The place of action [the body]",
+        "the performer",
+        "ultimately the Supersoul",
+        "all of these"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "12",
+      "text": "The factor which motivate the action is ?",
+      "options": [
+        "work",
+        "senses",
+        "knowledge",
+        "doer"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "13",
+      "text": "one constituents of action is ?",
+      "options": [
+        "love",
+        "fear",
+        "passion",
+        "senses"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "14",
+      "text": "One has to undergo the psychological processes of thinking, feeling and willing, and that is called impetus?",
+      "options": [
+        "Impetus",
+        "work",
+        "sense gratification",
+        "anxiety"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "15",
+      "text": "That knowledge by which one undivided spiritual nature is seen in all living entities, though they are divided into innumerable forms, you should understand to be in ________?",
+      "options": [
+        "Mode of Goodness",
+        "Mode of Passion",
+        "Mode of Ignorance",
+        "Mode of Happiness"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "16",
+      "text": "That knowledge by which one sees that in every different body there is a different type of living entity you should understand to be in the ______?",
+      "options": [
+        "Mode of Goodness",
+        "Mode of Passion",
+        "Mode of Ignorance",
+        "Mode of Happiness"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "17",
+      "text": "Performing actions in terms of the directions of the scriptures is called________?",
+      "options": [
+        "pravrtti",
+        "paap",
+        "punya",
+        "sneh"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "18",
+      "text": "What is the significance of remembering the Divine at the time of death?",
+      "options": [
+        "Attaining material wealth",
+        "Liberation from the cycle of birth and death",
+        "Achieving worldly success",
+        "Enhancing one's social status"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "19",
+      "text": "Arjuna asks Krishna about the ultimate reality. What does Krishna reveal about this ultimate reality?",
+      "options": [
+        "Impermanence of the material world",
+        "The eternal nature of the soul",
+        "The importance of rituals",
+        "The supremacy of a particular deity"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "20",
+      "text": "What are the different paths that lead to liberation, and how do they differ from one another?",
+      "options": [
+        "Jnana Yoga, Bhakti Yoga, Karma Yoga",
+        "Renunciation, Asceticism, Meditation",
+        "Devotion, Knowledge, Selfless Action",
+        "Yoga of Knowledge, Yoga of Devotion, Yoga of Renunciation"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "21",
+      "text": "According to the Bhagavad Gita, what is the role of meditation in attaining spiritual goals?",
+      "options": [
+        "It is unnecessary for spiritual progress",
+        "It is the only path to liberation",
+        "It complements other paths like knowledge and devotion",
+        "It leads to material success"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "22",
+      "text": "Krishna talks about the concept of 'Akshara Brahman'. What does it signify, and how does it relate to the eternal soul?",
+      "options": [
+        "Temporary reality; relates to the physical body",
+        "Eternal reality; relates to the indestructible soul",
+        "Illusionary concept; relates to material possessions",
+        "Symbolic representation; relates to social status"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "23",
+      "text": "Krishna describes the process of departing from the mortal world. What guidance does he provide regarding the state of mind during the final moments of life?",
+      "options": [
+        "Attachment to worldly possessions",
+        "Attachment to loved ones",
+        "Remembrance of the Divine with devotion",
+        "Worry about future incarnations"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "24",
+      "text": "What is the nature of the knowledge Krishna imparts to Arjuna?",
+      "options": [
+        "Secret rituals",
+        "Mundane wisdom",
+        "Transcendental knowledge",
+        "Scientific discoveries"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "25",
+      "text": "Krishna describes a specific type of devotee. What qualities characterize this devotee?",
+      "options": [
+        "One who performs rituals mechanically",
+        "One who worships with sincerity and love",
+        "One who renounces the world completely",
+        "One who seeks material wealth"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "26",
+      "text": "What is the ultimate purpose of all sacrifices and penances?",
+      "options": [
+        "Attainment of material success",
+        "Pleasing the gods for personal gain",
+        "Liberation and devotion to the Supreme",
+        "Accumulating good karma for future lives"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "27",
+      "text": "Krishna discusses the concept of 'Paramatma'. What does Paramatma refer to?",
+      "options": [
+        "The individual soul",
+        "The Supreme Soul",
+        "Ritualistic actions",
+        "The physical body"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "28",
+      "text": "Krishna mentions a specific quality that is dear to Him. What is this quality?",
+      "options": [
+        "Anger",
+        "Humility",
+        "Attachment",
+        "Ignorance"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "29",
+      "text": "What is the significance of offering even a leaf, a flower, or water to the Divine?",
+      "options": [
+        "It is a meaningless gesture",
+        "It pleases the Divine when offered with love",
+        "Only elaborate rituals matter",
+        "It attracts material wealth"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "30",
+      "text": "Krishna speaks about the equality of all beings in Chapter 9. What does He emphasize regarding this equality?",
+      "options": [
+        "Equality in material possessions",
+        "Equality in social status",
+        "Spiritual equality beyond external differences",
+        "Equality in physical strength"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "31",
+      "text": "Krishna mentions a particular quality that leads to bondage. What is this quality?",
+      "options": [
+        "Detachment",
+        "Renunciation",
+        "Selfless service",
+        "Desire for personal gain"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "32",
+      "text": "What is the term used to describe the divine energy that sustains and nourishes all living beings?",
+      "options": [
+        "Shakti",
+        "Maya",
+        "Prakriti",
+        "Kundalini"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "33",
+      "text": "What does Arjuna witness when Lord Krishna reveals his universal form (Vishwaroopa)?",
+      "options": [
+        "A dazzling light",
+        "A serene landscape",
+        "A cosmic, awe-inspiring vision",
+        "Nothing, it's an illusion"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "34",
+      "text": "Which deity's presence is explicitly mentioned in the universal form of Krishna?",
+      "options": [
+        "Lord Shiva",
+        "Lord Brahma",
+        "Goddess Lakshmi",
+        "All of the above"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "35",
+      "text": "How does Arjuna feel upon witnessing the cosmic form of Krishna?",
+      "options": [
+        "Fearful and bewildered",
+        "Excited and joyful",
+        "Indifferent and calm",
+        "Amused and entertained"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "36",
+      "text": "What is Arjuna's response to Krishna's universal form, and what does he request?",
+      "options": [
+        "Surrender; he requests Krishna to destroy his enemies",
+        "Anger; he requests Krishna to leave the battlefield",
+        "Joy; he requests Krishna to grant him wealth and power",
+        "Fear; he requests Krishna to protect him"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "37",
+      "text": "What important teachings does Krishna convey through the vision of the universal form?",
+      "options": [
+        "The impermanence of life",
+        "The importance of duty and righteousness",
+        "The power of devotion and surrender",
+        "All of the above"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "38",
+      "text": "In Chapter 12, what does Krishna describe as the highest form of devotion?",
+      "options": [
+        "Ritualistic worship",
+        "Meditation and self-discipline",
+        "Unconditional love and surrender",
+        "Charity and philanthropy"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "39",
+      "text": "What qualities does Krishna mention as characteristic of a true devotee?",
+      "options": [
+        "Anger and pride",
+        "Humility and compassion",
+        "Greed and envy",
+        "Arrogance and selfishness"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "40",
+      "text": "Krishna describes the ideal devotee as one who treats friends and enemies with:",
+      "options": [
+        "Favoritism",
+        "Hostility",
+        "Equanimity",
+        "Indifference"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "41",
+      "text": "According to Chapter 12, what does Krishna say about those who are devoted to the formless, unmanifested aspect of the divine?",
+      "options": [
+        "They attain liberation easily",
+        "Their path is difficult",
+        "They are not true devotees",
+        "They achieve material success"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "42",
+      "text": "What advice does Krishna give regarding the mind in the context of devotion?",
+      "options": [
+        "Control the mind through severe ascetic practices",
+        "Ignore the mind and focus on external rituals",
+        "Engage the mind in continuous contemplation on the divine",
+        "Let the mind wander freely"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "43",
+      "text": "Yoga is a means:",
+      "options": [
+        "Ashtang yoga",
+        "meditation",
+        "To understand the world",
+        "To understand the super soul"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "44",
+      "text": "________derived from a combination of the senses and the sense objects is always a cause of distress and should be avoided by all means.",
+      "options": [
+        "Happiness",
+        "Sadness",
+        "Meditation",
+        "Depression"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "45",
+      "text": "________derived from a combination of the senses and the sense objects is always a cause of distress and should be avoided by all means.",
+      "options": [
+        "Happiness",
+        "Sadness",
+        "Meditation",
+        "Depression"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "46",
+      "text": "According to bhagavad gita, men worshipping demigods are in \n        <br>A) Mode of passion\n        <br>B) Mode of goodness\n        <br>C) Mode of ignorance\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "47",
+      "text": "According to bhagavad gita, the demoniac person thinks- so much wealth do I have today, and \n        <br>A) I will gain more according to my schemes\n        <br>B) It will increase in future, more and more\n        <br>C) I shall give some charity, and thus I shall rejoice\n        <br>D) I am the richest man, surrounded by aristocratic relatives\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "A & B",
+        "A & C",
+        "A, B, C, & D"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "48",
+      "text": "Give the English meaning of mäm apräpyaiva kaunteya.\n        <br>A) O son of Kuntī, such persons can approach me\n        <br>B) O son of Kuntī, such persons can never approach me\n        <br>C) Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "A & B both depending upon the following text",
+        "none of these"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "49",
+      "text": "According to bhagavad gita, the sacrifice performed for some material benefit, or for the sake of pride gets counted in\n        <br>A) Mode of passion\n        <br>B) Mode of goodness\n        <br>C) Mode of ignorance\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "50",
+      "text": "Three gates leading to hell-\n        <br>A) fame\n        <br>B) lust\n        <br>C) anger\n        <br>D) greed\n        <br>Choose the most appropriate option below",
+      "options": [
+        "B only",
+        "A, C & D",
+        "A, B & C",
+        "B, C & D"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "51",
+      "text": "What type of charity is considered Sattvic?",
+      "options": [
+        "Charity given with expectation of return",
+        "Charity given reluctantly",
+        "Charity given at the right place, time, and to a worthy recipient without expectation of return",
+        "Hoarding wealth without sharing"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "52",
+      "text": "What is the fate of those who are constantly driven by desires?\n        <br>A) endless sufferings\n        <br>B) rebirth as divine beings\n        <br>C) achieving material success \n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "A & C"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "53",
+      "text": "Demoniac peoples say that the world is\n        <br>A) unreal\n        <br>B) with no foundation\n        <br>C) no God in control\n        <br>D) produced of sex desire and has no cause other than lust\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A & D",
+        "A only",
+        "D only",
+        "A, B, C & D"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "54",
+      "text": "The transcendental qualities are favourable to ____, whereas the demoniac qualities make for ____ \n        <br>A) bondage\n        <br>B) way to hell\n        <br>C) liberation\n        <br>D) way to heaven\n        <br>Fill in the blanks with the most appropriate options below",
+      "options": [
+        "D & C respectively",
+        "C & A respectively",
+        "D & A respectively",
+        "D & B respectively"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "55",
+      "text": "According to bhagavad gita, the sacrifice performed without regard for the directions of scripture gets counted in\n        <br>A) Mode of passion\n        <br>B) Mode of goodness\n        <br>C) Mode of ignorance\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "56",
+      "text": "According to bhagavad gita, charity given out of duty, without expectation of return, at the proper time and place, and to a worthy person is considered to be in\n        <br>A) Mode of passion\n        <br>B) Mode of goodness\n        <br>C) Mode of ignorance\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "57",
+      "text": "According to bhagavad gita, contributions for indugence in intoxication and gambling is counted in\n        <br>A) Mode of passion\n        <br>B) Mode of goodness\n        <br>C) Mode of darkness\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "58",
+      "text": "Anything done as sacrifice, charity or penance without ____ is impermanent\n        <br>A) being in mode of goodness\n        <br>B) faith in the supreme\n        <br>C) questioning for the cause\n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "59",
+      "text": "According to bhagavad gita, charity performed at an impure place, at am improper time, to unworthy persons, or without proper attention and respect is in\n        <br>A) Mode of passion \n        <br>B) Mode of goodness \n        <br>C) Mode of ignorance \n        <br>Choose the most appropriate option below",
+      "options": [
+        "A only",
+        "B only",
+        "C only",
+        "B & C"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "60",
+      "text": "Taking shelter of insatiable lust, the demoniac are always attracted by the",
+      "options": [
+        "wealth",
+        "fame",
+        "impermanent",
+        "permanent"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "61",
+      "text": "What is the significance of the word 'dharma-kṣetra' in the context of the Bhagavad-gītā?",
+      "options": [
+        "A place for political negotiations",
+        "A place where religious rituals are performed",
+        "A battlefield for personal duels",
+        "A center for agricultural activities"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "62",
+      "text": "Why was Dhṛtarāṣṭra doubtful about his sons' victory on the Battlefield of Kurukṣetra?",
+      "options": [
+        "He doubted their military strength",
+        "He questioned the influence of the holy place on the battle",
+        "He feared interference from denizens of heaven",
+        "He was unsure about their determination to fight"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "63",
+      "text": "How did Sañjaya gain the ability to envision the Battlefield of Kurukṣetra?",
+      "options": [
+        "Through meditation and ascetic practices",
+        "By the mercy of Vyāsa, his teacher",
+        "Through a divine vision granted by Lord Kṛṣṇa",
+        "By studying ancient scriptures"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "64",
+      "text": "What distinguishes a person with genuine devotion to the Lord?",
+      "options": [
+        "Material qualifications and education",
+        "Godly qualities and compassion",
+        "Culture and advanced thinking",
+        "Physical strength and fighting spirit"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "65",
+      "text": "Why was Arjuna overwhelmed with compassion on the battlefield?",
+      "options": [
+        "Due to weakness and fear",
+        "Seeing the fighting spirit of his own soldiers",
+        "Anticipating the imminent death of soldiers from both parties",
+        "Witnessing the advanced material qualifications of the opponents"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "66",
+      "text": "What distinguishes the symptoms in Arjuna?",
+      "options": [
+        "Weakness and fear",
+        "Soft-heartedness and compassion",
+        "Physical strength and determination",
+        "Superior material qualifications"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "67",
+      "text": "What does Krishna consider false magnanimity or nonviolence in Arjuna's attitude?",
+      "options": [
+        "Arjuna's respect for Bhishma and his relatives",
+        "Arjuna's hesitation due to compassion",
+        "Arjuna's adherence to Kshatriya principles",
+        "Arjuna's willingness to negotiate with the enemy"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "68",
+      "text": "Why does Krishna emphasize that Arjuna should not become an unworthy son of a Kshatriya?",
+      "options": [
+        "To preserve Arjuna's reputation as a warrior",
+        "To maintain the honor of the Kshatriya lineage",
+        "To please Bhishma and his relatives",
+        "To avoid conflicts within the family"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "69",
+      "text": "What is emphasized as a key aspect of the proper discharge of duty?",
+      "options": [
+        "Achieving permanent happiness",
+        "Tolerating temporary happiness and distress",
+        "Avoiding climatic inconveniences",
+        "Ignoring prescribed rules and regulations"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "70",
+      "text": "What is a key quality that makes a person eligible for liberation?",
+      "options": [
+        "Accumulating material wealth",
+        "Tolerating the onslaughts of distress and happiness",
+        "Avoiding all difficulties in life",
+        "Pursuing worldly desires without restraint"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "71",
+      "text": "In the varṇāśrama institution, what is mentioned as the fourth stage of life that requires adopting a painstaking situation?",
+      "options": [
+        "Brahmacharya",
+        "Grihastha",
+        "Vānaprastha",
+        "Sannyāsa"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "72",
+      "text": "What is the fundamental difference between the body and the spirit soul?",
+      "options": [
+        "The body is eternal, and the spirit soul undergoes changes.",
+        "The body undergoes constant changes, while the spirit soul remains permanent.",
+        "Both the body and the spirit soul are eternal.",
+        "The spirit soul is subject to growth and old age, unlike the body."
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "73",
+      "text": "What does the Viṣṇu Purāṇa state about Viṣṇu and His abodes?",
+      "options": [
+        "They are non-existent.",
+        "They have material existence.",
+        "They have self-illuminated spiritual existence.",
+        "They are part of the changing material world."
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "74",
+      "text": "What is the main purpose of the Lord's instruction to living entities who are bewildered by ignorance?",
+      "options": [
+        "To establish the eternal relationship between the worshiper and the worshipable.",
+        "To promote self-study and self-realization.",
+        "To emphasize the similarities between the energy and the energetic.",
+        "To explain the nature of the Supreme Personality of Godhead."
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "75",
+      "text": "What is the main topic of Chapter 14 in the Bhagavad Gita?",
+      "options": [
+        "Karma Yoga",
+        "The Yoga of Devotion",
+        "The Yoga of Knowledge",
+        "The Three Gunas"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "76",
+      "text": "Who is the speaker of Chapter 14?",
+      "options": [
+        "Arjuna",
+        "Yudhishthira",
+        "Bhishma",
+        "Lord Krishna"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "77",
+      "text": "What does one attain by knowing the knowledge discussed in Chapter 14?",
+      "options": [
+        "Material wealth",
+        "Liberation from sins",
+        "Worldly success",
+        "Power and fame"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "78",
+      "text": "What is the source of birth in the material world, according to Verse 3?",
+      "options": [
+        "Atman",
+        "Brahman",
+        "Prakriti",
+        "Karma"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "79",
+      "text": "What is the nature of the knowledge described in Chapter 14?",
+      "options": [
+        "Ordinary knowledge",
+        "Inferior knowledge",
+        "Supreme knowledge",
+        "Historical knowledge"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "80",
+      "text": "Who is referred to as the seed-giving father in Verse 3?",
+      "options": [
+        "Lord Shiva",
+        "Lord Brahma",
+        "Lord Vishnu",
+        "Lord Krishna"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "81",
+      "text": "What is the significance of knowing the Supreme Lord as unborn and beginningless?",
+      "options": [
+        "Accumulation of wealth",
+        "Liberation from sins",
+        "Material success",
+        "Intellectual knowledge"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "82",
+      "text": "According to Chapter 14, what is the material substance called?",
+      "options": [
+        "Atman",
+        "Brahman",
+        "Prakriti",
+        "Karma"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "83",
+      "text": "Who are born from the mind of the Supreme Lord, according to Verse 4?",
+      "options": [
+        "Seven great sages",
+        "Four other great sages",
+        "Manus",
+        "All of the above"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "84",
+      "text": "What is the ultimate goal of becoming fixed in the knowledge mentioned in Chapter 14?",
+      "options": [
+        "Wealth and prosperity",
+        "Liberation from all sins",
+        "Worldly achievements",
+        "Fame and recognition"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "85",
+      "text": "In Chapter 14, what happens to those established in the knowledge of the Supreme Lord?",
+      "options": [
+        "They are born at the time of creation",
+        "They are disturbed at the time of dissolution",
+        "They are not born at the time of creation",
+        "They are disturbed at the time of creation"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "86",
+      "text": "What term is used to describe the total material substance in Chapter 14?",
+      "options": [
+        "Atman",
+        "Brahman",
+        "Prakriti",
+        "Karma"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "87",
+      "text": "According to Chapter 14, who are the progenitors of all living beings?",
+      "options": [
+        "Seven great sages",
+        "Four other great sages",
+        "Manus",
+        "Lord Krishna"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "88",
+      "text": "What does one attain by knowing the Supreme Lord's transcendental nature?",
+      "options": [
+        "Material success",
+        "Liberation from all sins",
+        "Intellectual prowess",
+        "Worldly recognition"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "89",
+      "text": "How is the knowledge in Chapter 14 described?",
+      "options": [
+        "Inferior knowledge",
+        "Ordinary knowledge",
+        "Transcendental knowledge",
+        "Scientific knowledge"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "90",
+      "text": "Which of the following is the Modes of Material Nature?",
+      "options": [
+        "Goodness",
+        "Ignorance",
+        "Passion",
+        "All of These"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "91",
+      "text": "What is the significance of remembering the Divine at the time of death?",
+      "options": [
+        "Attaining material wealth",
+        "Liberation from the cycle of birth and death",
+        "Achieving worldly success",
+        "Enhancing one's social status"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "92",
+      "text": "Arjuna asks Krishna about the ultimate reality. What does Krishna reveal about this ultimate reality?",
+      "options": [
+        "Impermanence of the material world",
+        "The eternal nature of the soul",
+        "The importance of rituals",
+        "The supremacy of a particular deity"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "93",
+      "text": "What are the different paths that lead to liberation, and how do they differ from one another?",
+      "options": [
+        "Jnana Yoga, Bhakti Yoga, Karma Yoga",
+        "Renunciation, Asceticism, Meditation",
+        "Devotion, Knowledge, Selfless Action",
+        "Yoga of Knowledge, Yoga of Devotion, Yoga of Renunciation"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "94",
+      "text": "According to the Bhagavad Gita, what is the role of meditation in attaining spiritual goals?",
+      "options": [
+        "It is unnecessary for spiritual progress",
+        "It is the only path to liberation",
+        "It complements other paths like knowledge and devotion",
+        "It leads to material success"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "95",
+      "text": "Krishna talks about the concept of 'Akshara Brahman'. What does it signify, and how does it relate to the eternal soul?",
+      "options": [
+        "Temporary reality; relates to the physical body",
+        "Eternal reality; relates to the indestructible soul",
+        "Illusionary concept; relates to material possessions",
+        "Symbolic representation; relates to social status"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "96",
+      "text": "Krishna describes the process of departing from the mortal world. What guidance does he provide regarding the state of mind during the final moments of life?",
+      "options": [
+        "Attachment to worldly possessions",
+        "Attachment to loved ones",
+        "Remembrance of the Divine with devotion",
+        "Worry about future incarnations"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "97",
+      "text": "What is the nature of the knowledge Krishna imparts to Arjuna?",
+      "options": [
+        "Secret rituals",
+        "Mundane wisdom",
+        "Transcendental knowledge",
+        "Scientific discoveries"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "98",
+      "text": "Krishna describes a specific type of devotee. What qualities characterize this devotee?",
+      "options": [
+        "One who performs rituals mechanically",
+        "One who worships with sincerity and love",
+        "One who renounces the world completely",
+        "One who seeks material wealth"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "99",
+      "text": "What is the ultimate purpose of all sacrifices and penances?",
+      "options": [
+        "Attainment of material success",
+        "Pleasing the gods for personal gain",
+        "Liberation and devotion to the Supreme",
+        "Accumulating good karma for future lives"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "100",
+      "text": "Krishna discusses the concept of 'Paramatma'. What does Paramatma refer to?",
+      "options": [
+        "The individual soul",
+        "The Supreme Soul",
+        "Ritualistic actions",
+        "The physical body"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "101",
+      "text": "Krishna mentions a specific quality that is dear to Him. What is this quality?",
+      "options": [
+        "Anger",
+        "Humility",
+        "Attachment",
+        "Ignorance"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "102",
+      "text": "What is the significance of offering even a leaf, a flower, or water to the Divine?",
+      "options": [
+        "It is a meaningless gesture",
+        "It pleases the Divine when offered with love",
+        "Only elaborate rituals matter",
+        "It attracts material wealth"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "103",
+      "text": "Krishna speaks about the equality of all beings in Chapter 9. What does He emphasize regarding this equality?",
+      "options": [
+        "Equality in material possessions",
+        "Equality in social status",
+        "Spiritual equality beyond external differences",
+        "Equality in physical strength"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "104",
+      "text": "Krishna mentions a particular quality that leads to bondage. What is this quality?",
+      "options": [
+        "Detachment",
+        "Renunciation",
+        "Selfless service",
+        "Desire for personal gain"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "105",
+      "text": "What is the term used to describe the divine energy that sustains and nourishes all living beings?",
+      "options": [
+        "Shakti",
+        "Maya",
+        "Prakriti",
+        "Kundalini"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "106",
+      "text": "What is the central theme of chapter 7?",
+      "options": [
+        "Devotion",
+        "Knowledge",
+        "Renunciation",
+        "Meditation"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "107",
+      "text": "According to Lord Krishna, what is the highest form of worship?",
+      "options": [
+        "Rituals and ceremonies",
+        "Meditation",
+        "Chanting the holy names",
+        "Offering sacrifices"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "108",
+      "text": "According to chapter 7, what is ultimate goal of knowledge?",
+      "options": [
+        "Liberation",
+        "Material success",
+        "Devotion",
+        "Renunciation"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "109",
+      "text": "what does Lord Krishna reveal about His divine manifestations in chapter 7?",
+      "options": [
+        "They are eternal",
+        "They are temporary",
+        "They are illusory",
+        "They are material"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "110",
+      "text": "In chapter 7, Lord Krishna talks about how many types of energy?",
+      "options": [
+        "One",
+        "Two",
+        "Five",
+        "Seven"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "111",
+      "text": "Lord Krishna describes which two types of energies in chapter 7?",
+      "options": [
+        "Material and Spiritual",
+        "Divine and Demonic",
+        "Active and Passive",
+        "Positive and Negative"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "112",
+      "text": "How one can understand Lord Krishna?",
+      "options": [
+        "From Krishna only",
+        "From pure devotees",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "113",
+      "text": "Which mode is most favorable for Krishna Consciousness?",
+      "options": [
+        "Mode of goodness",
+        "Mode of passion",
+        "Mode of ignorance",
+        "Mode of laziness"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "114",
+      "text": "In which verse of chapter 7 , Lord Krishna says I am the taste of water?",
+      "options": [
+        "Verse 7.6",
+        "verse 7.7",
+        "verse 7.8",
+        "Verse 7.9"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "115",
+      "text": "Which is not the state of material existence ?",
+      "options": [
+        "Mode of goodness",
+        "Mode of passion",
+        "Mode of ignorance",
+        "Mode of laziness"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "116",
+      "text": "what is recommended for understanding the Supreme Lord ?",
+      "options": [
+        "Meditation",
+        "Studying scriptures",
+        "devotional service and surrender",
+        "Speculations"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "117",
+      "text": "What is the ultimate goal of human life?",
+      "options": [
+        "wealth and power",
+        "sensory pleasures",
+        "fame and recognition",
+        "realizing the Supreme Lord"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "118",
+      "text": "What is purpose of yoga according to chapter 7?",
+      "options": [
+        "Achieving physical and mental health",
+        "Attaining success",
+        "Knowing the Supreme Lord",
+        "Both A and C"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "119",
+      "text": "What is purpose of yoga according to chapter 7?",
+      "options": [
+        "Achieving physical and mental health",
+        "Attaining success",
+        "Knowing the Supreme Lord",
+        "Both A and C"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "120",
+      "text": "Which is the divine energy that sustains all living beings?",
+      "options": [
+        "Prakriti",
+        "Shakti",
+        "Maya",
+        "Avidhya"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "121",
+      "text": "How many among thousands of people endeavor for spiritual perfection?",
+      "options": [
+        "Only a few",
+        "Many",
+        "Most",
+        "None"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "122",
+      "text": "According to Krishna's explanation in Chapter 5, what does he consider to be better: renunciation of work or work in devotion?",
+      "options": [
+        "Renunciation of work",
+        "Work in devotion",
+        "Both are equally beneficial",
+        "Neither is beneficial"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "123",
+      "text": "How does Krishna describe a person who works in devotion with his mind and senses controlled?",
+      "options": [
+        "Engaged in sense gratification",
+        "Entangled in material desires",
+        "In divine consciousness, aloof and situated in peace and happiness",
+        "Detached from all activities"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "124",
+      "text": "What is the term used to describe the process that helps one escape the result of fruitive action and entanglement in rebirth",
+      "options": [
+        "Bhakti Yoga",
+        "Karma Yoga",
+        "Janna Yoga",
+        "Dhyana Yoga"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "125",
+      "text": "In Krishna consciousness, what does it mean for a person to be renounced",
+      "options": [
+        "Living in isolation from society",
+        "Renouncing all material possessions",
+        "Using everything in Krishna’s service",
+        "Abandoning all responsibilities"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "126",
+      "text": "Who is not the speaker of the Bhagavad Gita?",
+      "options": [
+        "Arjuna",
+        "Krishna",
+        "Sanjay",
+        "Bhishma"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "127",
+      "text": "In which scripture is the Bhagavad Gita a part?",
+      "options": [
+        "Mahabharata",
+        "Ramayana",
+        "Upanishads",
+        "Vedas"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "128",
+      "text": "Where does the conversation between Arjuna and Krishna take place?",
+      "options": [
+        "Kurukshetra",
+        "Dwaraka",
+        "Ayodhya",
+        "Varanasi"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "129",
+      "text": "What is the primary theme of the Bhagavad Gita?",
+      "options": [
+        "Love and Romance",
+        "Duty and righteousness",
+        "Wealth and Prosperity",
+        "Political Power"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "130",
+      "text": "Which yoga is not emphasized in the Bhagavad Gita?",
+      "options": [
+        "Hatha Yoga",
+        "Karma Yoga",
+        "Bhakti Yoga",
+        "Gyaan Yoga"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "131",
+      "text": "What is Arjuna’s initial reluctance to fight based on?",
+      "options": [
+        "Fear of losing",
+        "Attachment to family and friends",
+        "Desire for power",
+        "Lack of skill"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "132",
+      "text": "According to the Bhagavad Gita, what is the eternal essence of all living beings?",
+      "options": [
+        "Atman",
+        "Mana",
+        "Prana",
+        "Brahman"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "133",
+      "text": "Which chapter of the Bhagavad Gita is known as the 'Yoga of Devotion'?",
+      "options": [
+        "Chapter 2",
+        "Chapter 6",
+        "Chapter 9",
+        "Chapter 12"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "134",
+      "text": "What is the term for selfless action without attachment to the results, as advocated in the Bhagavad Gita?",
+      "options": [
+        "Nishkama Karma",
+        "Bhakti Yoga",
+        "Jnana Yoga",
+        "Dhyana Yoga"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "135",
+      "text": "According to Krishna, what is the cause of suffering in the material world?",
+      "options": [
+        "Lack of knowledge",
+        "Attachment and desire",
+        "Physical pain",
+        "Bad karma"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "136",
+      "text": "Which divine quality does Krishna describe in Chapter 16 of the Bhagavad Gita?",
+      "options": [
+        "Humility",
+        "Devotion",
+        "Fearlessness",
+        "Detachment"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "137",
+      "text": "In the Bhagavad Gita, what does Krishna compare the soul to?",
+      "options": [
+        "Fire",
+        "Water",
+        "Wind",
+        "Space"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "138",
+      "text": "According to Krishna, what is the purpose of life?",
+      "options": [
+        "Accumulation of wealth",
+        "Pursuit of pleasure",
+        "Self-realization and spiritual growth",
+        "Social status"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "139",
+      "text": "How many shlokas were spoken by Lord Krishna in the Bhagavad Gita?",
+      "options": [
+        "474",
+        "700",
+        "18",
+        "574"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    },
+    {
+      "sourceId": "140",
+      "text": "In which parva of Mahabharata was the Bhagavad Gita spoken?",
+      "options": [
+        "Adi Parva",
+        "Shanti Parva",
+        "Bhishma Parva",
+        "Drona Parva"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "141",
+      "text": "According to Krishna, what is the ultimate goal of life?",
+      "options": [
+        "Wealth and prosperity",
+        "Liberation (Moksha)",
+        "Pleasure and enjoyment",
+        "Fame and recognition"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "142",
+      "text": "What is the significance of the term 'Bhagavad Gita'?",
+      "options": [
+        "Song of the Lord",
+        "Song of Devotion",
+        "Song of Wisdom",
+        "Song of Victory"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "143",
+      "text": "Who serves as Arjuna's charioteer in the Bhagavad Gita?",
+      "options": [
+        "Bhishma",
+        "Dronacharya",
+        "Krishna",
+        "Karna"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "144",
+      "text": "What is the name of Arjuna's bow in the Mahabharata?",
+      "options": [
+        "Gandiva",
+        "Sharanga",
+        "Pinaka",
+        "Vijaya"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "145",
+      "text": "In which war does the Bhagavad Gita take place?",
+      "options": [
+        "Ramayana War",
+        "Kurukshetra War",
+        "Mahabharata War",
+        "Battle of Lanka"
+      ],
+      "correctOptionIndex": 1,
+      "timer": 15
+    },
+    {
+      "sourceId": "146",
+      "text": "According to Krishna, what is the nature of the self (Atman)?",
+      "options": [
+        "Immortal and eternal",
+        "Subject to birth and death",
+        "Temporary and changing",
+        "Illusory and non-existent"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "147",
+      "text": "What is the concept of 'Dharma' in the Bhagavad Gita?",
+      "options": [
+        "Duty and righteousness",
+        "Wealth and prosperity",
+        "Pleasure and enjoyment",
+        "Liberation"
+      ],
+      "correctOptionIndex": 0,
+      "timer": 15
+    },
+    {
+      "sourceId": "148",
+      "text": "Which chapter of the Bhagavad Gita is known as the 'Yoga of Knowledge'?",
+      "options": [
+        "Chapter 3",
+        "Chapter 7",
+        "Chapter 13",
+        "Chapter 18"
+      ],
+      "correctOptionIndex": 2,
+      "timer": 15
+    },
+    {
+      "sourceId": "149",
+      "text": "According to the Bhagavad Gita, what is the purpose of performing one's duties?",
+      "options": [
+        "Accumulation of wealth",
+        "Social recognition",
+        "Personal satisfaction",
+        "Spiritual growth and self-realization"
+      ],
+      "correctOptionIndex": 3,
+      "timer": 15
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── Helpers ──────────────────────────────────────────────
+    function game() {
+      return get(/databases/$(database)/documents/meta/gameState).data;
+    }
+    function question(qId) {
+      return get(/databases/$(database)/documents/questions/$(qId)).data;
+    }
+    function isAdmin() {
+      return request.auth != null
+          && request.auth.token.email == 'admin@quizlive.internal'
+          && request.auth.token.firebase.sign_in_provider == 'password';
+    }
+    function isGooglePlayer() {
+      return request.auth != null
+          && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+    function attemptPath(attemptId) {
+      return /databases/$(database)/documents/attempts/$(attemptId);
+    }
+
+    // Blind answer validation — clients must NOT include isCorrect or score.
+    // Correctness is computed at read time from /answerKeys (locked during
+    // question phase) so the rule never acts as an oracle. Previously the
+    // rule checked isCorrect against the real correctAnswer, which let a
+    // DevTools attacker probe each option (try isCorrect=true, reject = wrong
+    // answer, retry) to learn the correct answer mid-question.
+    function answerIsValid(answerId, d) {
+      return d.questionId is string
+          && d.playerId is string
+          && d.attemptId is string
+          && answerId == d.questionId + '_' + d.playerId + '_' + d.attemptId
+          && get(/databases/$(database)/documents/players/$(d.playerId)).data.activeAttemptId == d.attemptId
+          && get(attemptPath(d.attemptId)).data.uid == d.playerId
+          && get(attemptPath(d.attemptId)).data.status == 'active'
+          && d.answer is int
+          && d.answer >= 0 && d.answer <= 3
+          && d.timer is number
+          && d.timer > 0
+          && d.timer == question(d.questionId).timer
+          && d.questionStartedAt is timestamp
+          && d.questionStartedAt == game().questionStartTime
+          && d.timestamp == request.time
+          && d.keys().hasOnly(['questionId', 'playerId', 'attemptId', 'answer', 'questionStartedAt', 'timer', 'timestamp'])
+          && request.time <= game().questionStartTime + duration.value(question(d.questionId).timer, 's')
+          && (!('currentQuestionId' in game()) || d.questionId == game().currentQuestionId)
+          && request.auth.uid == d.playerId
+          && !('isCorrect' in d)
+          && !('score' in d)
+          && game().phase == 'question';
+    }
+
+    // ─── meta/gameState ───────────────────────────────────────
+    // Public read. One-time bootstrap is locked to initial values so an
+    // attacker who deletes the doc can't recreate it with malicious state.
+    // After bootstrap, only the password-authenticated admin can update.
+    match /meta/{doc} {
+      allow read:   if true;
+      allow create: if request.resource.data.phase == 'waiting'
+                    && request.resource.data.currentQuestionIndex == 0
+                    && request.resource.data.questionStartTime == null;
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ─── questions ────────────────────────────────────────────
+    // Public read; admin-only write. Question docs MUST NOT contain a
+    // `correctAnswer` field — it lives in /answerKeys/{id} so players
+    // cannot fetch all answers via DevTools before answering.
+    match /questions/{id} {
+      allow read:   if true;
+      allow create, update: if isAdmin()
+                            && game().phase == 'waiting'
+                            && !('correctAnswer' in request.resource.data);
+      allow delete: if isAdmin() && game().phase == 'waiting';
+    }
+
+    // ─── answerKeys ───────────────────────────────────────────
+    // Holds {correctAnswer} per question, separate from the public question
+    // doc. Admin can always read/write. During a randomized session, only
+    // answer keys for questions already revealed by the host can be read.
+    match /answerKeys/{id} {
+      allow read:  if isAdmin()
+                   || game().phase == 'ended'
+                   || (
+                        (game().phase == 'results' || game().phase == 'leaderboard')
+                        && (
+                          (('revealedQuestionIds' in game())
+                            && id in game().revealedQuestionIds)
+                          || id == game().revealedQuestionId
+                          // Compatibility for sessions that started before
+                          // questionOrder/revealedQuestionId existed.
+                          || (!('questionOrder' in game())
+                              && question(id).order <= game().currentQuestionIndex)
+                        )
+                      );
+      allow write: if isAdmin() && game().phase == 'waiting';
+    }
+
+    // ─── players ──────────────────────────────────────────────
+    // Anyone can join (create) with a 2-20 char name and score=0.
+    // Only the participant's active attempt pointer can be changed by a player;
+    // names and scores remain immutable and scores are read from /answers.
+    match /players/{playerId} {
+      allow read:   if true;
+      allow create: if isGooglePlayer()
+                    && request.auth.uid == playerId
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() >= 2
+                    && request.resource.data.name.size() <= 20
+                    && request.resource.data.score == 0;
+      allow update: if isAdmin() || (
+                    isGooglePlayer()
+                    && request.auth.uid == playerId
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['activeAttemptId'])
+                    && (
+                      (request.resource.data.activeAttemptId is string
+                        && get(attemptPath(request.resource.data.activeAttemptId)).data.uid == request.auth.uid
+                        && get(attemptPath(request.resource.data.activeAttemptId)).data.status == 'active')
+                      ||
+                      (request.resource.data.activeAttemptId == null
+                        && resource.data.activeAttemptId is string
+                        && getAfter(attemptPath(resource.data.activeAttemptId)).data.status == 'invalidated')
+                    )
+                  );
+      allow delete: if isAdmin();
+    }
+
+    // One current participant attempt per account. Rejoining creates a fresh
+    // immutable attempt record; owners can only invalidate their active one.
+    match /attempts/{attemptId} {
+      allow read: if isAdmin() || (isGooglePlayer() && resource.data.uid == request.auth.uid);
+      allow create: if isGooglePlayer()
+                    && request.resource.data.id == attemptId
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.status == 'active'
+                    && exists(/databases/$(database)/documents/players/$(request.auth.uid))
+                    && (
+                      !('activeAttemptId' in get(/databases/$(database)/documents/players/$(request.auth.uid)).data)
+                      || get(/databases/$(database)/documents/players/$(request.auth.uid)).data.activeAttemptId == null
+                      || !exists(attemptPath(get(/databases/$(database)/documents/players/$(request.auth.uid)).data.activeAttemptId))
+                      || get(attemptPath(get(/databases/$(database)/documents/players/$(request.auth.uid)).data.activeAttemptId)).data.status in ['invalidated', 'completed']
+                    );
+      allow update: if isAdmin() || (
+                    isGooglePlayer()
+                    && resource.data.uid == request.auth.uid
+                    && resource.data.status == 'active'
+                    && request.resource.data.status == 'invalidated'
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'invalidatedAt'])
+                  );
+      allow delete: if isAdmin();
+    }
+
+    // Participant contact and enrollment details are private. Only the
+    // authenticated participant and admin may access their profile.
+    match /participantProfiles/{playerId} {
+      allow read: if isAdmin() || (isGooglePlayer() && request.auth.uid == playerId);
+      allow create, update: if isGooglePlayer()
+                            && request.auth.uid == playerId
+                            && request.resource.data.uid == request.auth.uid
+                            && request.resource.data.name is string
+                            && request.resource.data.email == request.auth.token.email
+                            && request.resource.data.audienceCategory in ['Student (YMCA)', 'General Audience']
+                            && request.resource.data.phoneNumber is string
+                            && request.resource.data.phoneNumber.matches('^[0-9]{10}$')
+                            && (request.resource.data.audienceCategory != 'Student (YMCA)' || (
+                              request.resource.data.rollNumber is string
+                              && request.resource.data.course is string
+                              && request.resource.data.branch is string
+                            ));
+      allow delete: if isAdmin();
+    }
+
+    // ─── answers ──────────────────────────────────────────────
+    // Blind writes only — no isCorrect or score fields allowed.
+    // Scores are computed at read time by joining with /answerKeys.
+    match /answers/{answerId} {
+      allow read: if isAdmin()
+                  || game().phase != 'question'
+                  || (request.auth != null && request.auth.uid == resource.data.playerId);
+      allow create: if isGooglePlayer()
+                    && exists(/databases/$(database)/documents/players/$(request.auth.uid))
+                    && answerIsValid(answerId, request.resource.data);
+      // One immutable submission per attempt and question prevents answer changes.
+      allow update: if false;
+      allow delete: if isAdmin() || (
+                    isGooglePlayer()
+                    && resource.data.playerId == request.auth.uid
+                    && get(attemptPath(resource.data.attemptId)).data.uid == request.auth.uid
+                    && get(attemptPath(resource.data.attemptId)).data.status == 'invalidated'
+                  );
+    }
+
+    // ─── sessions ─────────────────────────────────────────────
+    // Public read for history; admin-only write (saved when quiz ends).
+    match /sessions/{sessionId} {
+      allow read:  if isAdmin();
+      allow write: if isAdmin();
+    }
+  }
+}
