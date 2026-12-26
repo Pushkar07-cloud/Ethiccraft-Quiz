@@ -4,6 +4,8 @@
 
 # Ethiccraft-Quiz — Open Source Real-Time Quiz App (Kahoot / Slido / Mentimeter Alternative)
 
+**Live Demo:** [ethiccraft-quiz-v3.web.app](https://ethiccraft-quiz-v3.web.app)
+
 [![⚡ Quick Install — Free](https://img.shields.io/badge/⚡_Quick_Install-Free-brightgreen?style=for-the-badge)](docs/deploy-free.md)
 
 **Open source. Self-hosted. No subscriptions. No player accounts. Unlimited questions.**
