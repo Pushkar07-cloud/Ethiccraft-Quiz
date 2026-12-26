@@ -55,7 +55,7 @@ Ethiccraft-Quiz is a free, open-source, real-time multiplayer quiz and trivia pl
 
 ### ☁️ Recommended — Deploy to Vercel (no git needed)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Pushkar07-cloud/quizlive-custom&env=VITE_FIREBASE_API_KEY,VITE_FIREBASE_AUTH_DOMAIN,VITE_FIREBASE_PROJECT_ID,VITE_FIREBASE_STORAGE_BUCKET,VITE_FIREBASE_MESSAGING_SENDER_ID,VITE_FIREBASE_APP_ID,VITE_JOIN_URL&envDescription=Firebase%20config%20from%20your%20Firebase%20project%20settings&envLink=https://github.com/Pushkar07-cloud/quizlive-custom/blob/main/docs/deploy-free.md&project-name=ethiccraft-quiz&repository-name=ethiccraft-quiz)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Pushkar07-cloud/ethiccraft-quiz&env=VITE_FIREBASE_API_KEY,VITE_FIREBASE_AUTH_DOMAIN,VITE_FIREBASE_PROJECT_ID,VITE_FIREBASE_STORAGE_BUCKET,VITE_FIREBASE_MESSAGING_SENDER_ID,VITE_FIREBASE_APP_ID,VITE_JOIN_URL&envDescription=Firebase%20config%20from%20your%20Firebase%20project%20settings&envLink=https://github.com/Pushkar07-cloud/ethiccraft-quiz/blob/main/docs/deploy-free.md&project-name=ethiccraft-quiz&repository-name=ethiccraft-quiz)
 
 Click the button → Vercel clones the repo to your GitHub and walks you through the env vars. **You only need to set up Firebase first** (5 minutes) — [full guide here](docs/deploy-free.md).
 
@@ -79,8 +79,8 @@ Click the button → Vercel clones the repo to your GitHub and walks you through
 ### ⚡ Quickstart (localhost, developers only)
 
 ```bash
-git clone https://github.com/Pushkar07-cloud/quizlive-custom.git
-cd quizlive-custom
+git clone https://github.com/Pushkar07-cloud/ethiccraft-quiz.git
+cd ethiccraft-quiz
 npm install
 cp .env.example .env
 # fill in your Firebase config
